@@ -13,7 +13,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班 · 寒假</p>
-      <h1 class="hero__title">福字贴上墙，<br /><span class="hero__name">小鱼灯游起来。</span></h1>
+      <h1 class="hero__title">小鱼灯，<br /><span class="hero__name">游啊游。</span></h1>
       <p class="hero__subtitle">这是我四岁半的寒假：初一的红包、妈妈柜台前的年、结着薄冰的湖、第一场雪、爷爷写的福字、灯会里那盏小鱼灯，还有一碗烫嘴的汤圆。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories">${icon('book')} 打开我的寒假日记</a>
