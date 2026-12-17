@@ -70,7 +70,7 @@ npm run screenshots # 用 Playwright 截图到 docs/screenshots
 
 ## 关于插图
 
-所有插画路径（`images/stories/*.webp`、`images/characters/*.webp`、`images/chapters/*.webp`）已按故事写好说明与提示词，图片文件暂未生成。加载失败时，页面会自动回退到 `public/images/placeholder.svg`，不会出现破图。生成原图后，可用 `npm run images` 统一裁切压缩为 WebP。
+所有插画均为本系列单独生成的原创画面，以 WebP 形式存放在 `public/images/`：10 篇故事的配图、2 张章节封面、首页主视觉、17 张人物设定图，以及教室与商场等场景、书桌装饰图（部分与上学期共用）。原始 PNG 放在 `raw-images/generated/`，运行 `npm run images` 可统一裁切压缩为 WebP；加载失败时页面会自动回退到 `public/images/placeholder.svg`，不会出现破图。
 
 ## 数据与结构
 

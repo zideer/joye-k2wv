@@ -6,22 +6,9 @@ const root = process.cwd();
 const sourceDir = path.join(root, 'raw-images', 'generated');
 const outputRoot = path.join(root, 'public', 'images');
 
-const storyIds = Array.from({ length: 35 }, (_, index) => String(index + 1).padStart(2, '0'));
+const storyIds = Array.from({ length: 10 }, (_, index) => String(index + 1).padStart(2, '0'));
 const decorations = ['home'];
-const scenes = [
-  'autumn-park',
-  'classroom',
-  'fishing',
-  'huishan-niren',
-  'mall-nuts',
-  'porcelain',
-  'skating',
-  'spring-festival',
-  'tanghulu',
-  'tie-dye',
-  'wuxi-old-town',
-  'wuxi-train'
-];
+const scenes = ['classroom', 'mall-nuts'];
 const characters = [
   'joye',
   'teacher-mi',
@@ -50,7 +37,7 @@ const targets = [
     width: 900,
     height: 1200
   })),
-  ...[1, 2, 3, 4, 5].map((id) => ({
+  ...[1, 2].map((id) => ({
     source: `chapter-${id}.png`,
     output: `chapters/chapter-${id}.webp`,
     width: 1536,
