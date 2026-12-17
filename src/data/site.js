@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k2wv',
   ageRange: '4—5 岁 · 亲子共读',
   theme: '冬天很冷，年味很暖。',
-  motto: '放假啦，可中一班还住在我心里。'
+  motto: '福字贴上墙，小鱼灯游起来。'
 };
 
 const stagePlan = [
