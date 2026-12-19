@@ -2,7 +2,7 @@ export default {
   id: 7,
   title: '灯会那晚，我的小鱼灯游起来了',
   date: '2025-02-11',
-  age: '4 岁 6 个月',
+  age: '4 岁 7 个月',
   chapter: 2,
   category: 'culture',
   keywords: ['灯会', '小鱼灯', '元宵', '张申浦', '杨依鹿'],

@@ -1,7 +1,7 @@
 const KEYS = {
-  favorites: 'joye:k2s1:favorites',
-  read: 'joye:k2s1:read',
-  fontScale: 'joye:k2s1:fontScale'
+  favorites: 'joye:k2wv:favorites',
+  read: 'joye:k2wv:read',
+  fontScale: 'joye:k2wv:fontScale'
 };
 
 const FONT_SCALES = [0.92, 1, 1.15, 1.3, 1.45];

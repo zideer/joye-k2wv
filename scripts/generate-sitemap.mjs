@@ -3,7 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chapters } from '../src/data/chapters.js';
 
-const base = 'https://zideer.github.io/joye-k2s1';
+const base = 'https://zideer.github.io/joye-k2wv';
 const storiesDir = path.resolve('src/data/stories');
 const files = (await readdir(storiesDir)).filter((file) => /^\d{2}\.js$/.test(file)).sort();
 
